@@ -1,0 +1,135 @@
+The Dog Island Native Port License
+Version 1.0
+
+Copyright (c) 2026 StellTheFox. All rights reserved, except as granted below.
+
+
+IN SHORT
+
+  You may use the port, share it, take it apart and change it as you like.
+  If you share a changed version: say clearly that it is changed and by whom,
+  never pass it off as an official release or update, and do not sell the port
+  unless your own changes are what is being paid for.
+
+  This summary is only a guide. The terms below are the license.
+
+
+1. WHAT THIS LICENSE COVERS
+
+  "The Software" means the native port of The Dog Island distributed by
+  StellTheFox (TheDogIslandPort.exe and the files released with it) and the
+  tools, scripts and documents in this repository, in the form in which they
+  are published.
+
+  It does not cover:
+
+  a. The Dog Island itself. The game, its files, characters, music, pictures
+     and trademarks belong to their owners. The Software contains none of the
+     game's files and this license gives you no rights over them. You need
+     your own copy of the game to use the Software.
+
+  b. Third-party components included in the Software, which stay under their
+     own licenses:
+       - SDL3 (zlib License)
+       - MoonSharp (BSD 3-Clause License)
+       - Kenney Input Prompts (CC0 1.0)
+       - the .NET runtime (MIT License)
+     Their notices are in the "licenses" folder of the release.
+
+
+2. WHAT YOU MAY DO
+
+  Subject to the conditions in section 3, you may, free of charge:
+
+  a. Use the Software for any purpose.
+
+  b. Copy the Software and share unmodified copies with anyone.
+
+  c. Study how the Software works: reverse engineer, decompile and
+     disassemble it, by any means.
+
+  d. Modify the Software in any way, and use your modified version.
+
+  e. Share your modified version with anyone.
+
+  The source code of the port is not published. Nothing in this license
+  obliges the author to provide it, to give support, or to keep any version
+  available.
+
+
+3. CONDITIONS
+
+  3.1 Keep your changes clear
+
+  If you share a modified version, you must:
+
+  a. State plainly that it is a modified version of "The Dog Island Native
+     Port" by StellTheFox and is not the original.
+
+  b. Say who made the modifications (a name or a handle is enough) and
+     summarize what was changed.
+
+  c. Put that information where people see it before or while using your
+     version: in its readme, on the page it is downloaded from, or on a
+     screen of the program itself.
+
+  d. Give it a name or version label that cannot be mistaken for a release
+     by StellTheFox.
+
+  e. Keep the original credits and this license with it.
+
+  3.2 Do not pretend to be the author
+
+  You may not present your version as an official release, update, patch or
+  new version of the Software, nor say or suggest that StellTheFox made,
+  approved or supports it. You may, and must, say that it is based on the
+  Software; you may not speak in the author's name.
+
+  3.3 Selling
+
+  a. You may not sell, rent or otherwise charge for the Software as
+     published by the author.
+
+  b. You may not sell a modified version whose changes are trivial. Changes
+     such as renaming or repackaging it, replacing logos, texts or icons,
+     changing settings, or bundling it with other files do not justify a
+     price.
+
+  c. You may charge for a modified version only when your own modifications
+     are substantial original work, so that what is being paid for is that
+     work and not the Software itself. Conditions 3.1 and 3.2 still apply,
+     and the buyer must be able to learn, before paying, that the original
+     Software is distributed free of charge by its author.
+
+  d. Charging only the actual cost of delivering a copy (for example, a
+     physical medium) is not selling.
+
+  3.4 Pass these terms on
+
+  Every copy you share, modified or not, must come with a copy of this
+  license. The parts made by StellTheFox stay under this license whatever
+  terms you choose for your own additions.
+
+
+4. ENDING
+
+  If you break a condition of this license, the permissions it gives you end
+  automatically. They come back if you fix the problem within 30 days of
+  learning of it. Copies other people received from you before that are not
+  affected, as long as those people keep to the license themselves.
+
+
+5. NO WARRANTY
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+  ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+  CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER DEALINGS IN THE
+  SOFTWARE, INCLUDING LOSS OF SAVE DATA.
+
+
+6. ANYTHING ELSE
+
+  For any use this license does not allow, ask the author first.

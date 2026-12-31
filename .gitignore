@@ -1,0 +1,4 @@
+/assetTool/extracted/
+__pycache__/
+*.pyc
+*.iso
