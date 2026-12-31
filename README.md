@@ -2,7 +2,7 @@
 
 An unofficial native Windows port of the **USA PlayStation 2 version of The Dog Island (`SLUS-21551`)**, with tools for extracting and modding its assets.
 
-**Current version: 1.0.0**
+**Current version: 1.0.1**
 
 > [!TIP]
 > ## Join the Discord
